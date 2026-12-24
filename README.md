@@ -36,7 +36,7 @@ Photorealistic synthetic UGC can mislead viewers. If a clip promotes a product, 
 
 ## Author
 
-Keane ([@esrhengwu](https://x.com/esrhengwu) on X, [@ESRHENG](https://github.com/ESRHENG) on GitHub)
+Optimized and maintained by Keane ([@esrhengwu](https://x.com/esrhengwu) on X, [@ESRHENG](https://github.com/ESRHENG) on GitHub). This is his optimized, agent-ready version of the method: restructured into a reusable skill with a character-sheet workflow, a ten-block prompt template, and provider-agnostic generation guidance, tested end to end with a real 6-second generation.
 
 ## Credit
 
