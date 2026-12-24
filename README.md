@@ -38,10 +38,6 @@ Photorealistic synthetic UGC can mislead viewers. If a clip promotes a product, 
 
 Optimized and maintained by Keane ([@esrhengwu](https://x.com/esrhengwu) on X, [@ESRHENG](https://github.com/ESRHENG) on GitHub). This is his optimized, agent-ready version of the method: restructured into a reusable skill with a character-sheet workflow, a ten-block prompt template, and provider-agnostic generation guidance, tested end to end with a real 6-second generation.
 
-## Credit
-
-Method distilled and rewritten from a public tutorial by Billel ([@billelxyz](https://x.com/billelxyz/status/2134231591895322866)), "AI Realism using Muse 2 (FULL GUIDE)". This repository is an original, agent-ready write-up of the technique, not a copy of the article, and is not affiliated with the author.
-
 ## License
 
 MIT. Use it, fork it, ship videos with it.
