@@ -8,6 +8,7 @@ A reusable agent skill for generating photorealistic, phone-shot UGC-style AI vi
 
 - `SKILL.md` — the skill itself: the six realism rules, the character-sheet and product-reference workflow, and the ten-block prompt structure. Any video agent can read this file and follow it.
 - `references/prompt-template.md` — a fill-in ten-block prompt skeleton plus a worked example.
+- `references/character-sheet-prompt.md` — a copy-ready character sheet template: layout, photography settings, and how to write an ordinary, worn, believable person.
 - `skill.yaml` — descriptor for Muse-style skill loaders.
 
 ## Use it with your agent
