@@ -20,24 +20,25 @@ Filmed handheld by [relationship: partner / roommate / sibling] standing [where]
 Reference image 1 is [product, closed/packaged state]. Reference image 2 is [product, opened/in-use state]. Reference image 3 is a close-up of [detail that must survive]. Reference image 4 is the character sheet, for identity and outfit consistency only. The product appears first as in reference 1, then as in reference 2.
 
 **Block 6, lived-in scene**
-The room is mid-life: [three to five clutter details], [background sound source], [something slightly out of place]. Nothing is arranged for the camera.
+The room is mid-life: [three to five clutter details], [background sound source], [something slightly out of place]. Nothing is arranged for the camera. Leave the background alive.
 
 **Block 7, camera flaws, no performance**
 Handheld micro-shake throughout. The frame lags slightly when the subject moves, autofocus hunts once when a hand crosses the lens, and one zoom overshoots then settles. The subject never poses, never presents the product to the lens, and only glances at the camera by accident. No cinematic grade, no slow motion, no advertisement look.
 
 **Block 8, room sound and dialogue**
-Natural room tone: [ambient sounds], fabric and packaging noise, breathing. Short overlapping dialogue in [language]:
+Live sound: [three or four specific room sounds]. Two distinct natural voices, the operator's closer and louder because they hold the phone, accurate lip sync, no music, no narration. Each line said once, in order, as if just thought of; keep hesitations and breaths, and let one reply start on the tail of a laugh. Short overlapping dialogue in [the audience's language]:
 Operator: "[half-finished line]"
 Subject: "[natural reaction line]"
 Subject: "[trailing-off line]"
 
 **Block 9, three beats**
-0-5s: [ordinary setup, product not yet the focus].
-5-11s: [reveal and genuine, unperformed reaction].
-11-15s: [small human exchange, laughter or teasing, product already part of the scene].
+For a 15-second clip, 0-4s / 4-9s / 9-15s is a proven split. Each beat pairs one physical action with one short quoted line.
+0-4s: [ordinary setup, product not yet the focus, one short line].
+4-9s: [reveal and genuine, unperformed reaction, one unfinished line].
+9-15s: [small human exchange ending on a spontaneous gesture that shakes the phone].
 
 **Block 10, unfinished ending**
-The clip ends mid-moment while [subject] is still [talking / turning away / laughing]. No closing pose, no final product shot, recording stops a beat early.
+They carry on with what they are doing as recording stops, mid-moment while [subject] is still [talking / turning away / laughing]. Natural motion, ordinary exposure, no slow motion, no titles, no subtitles, no logos, no camera interface, no closing pose, no final product shot.
 
 ## Worked example (original, swap freely)
 
@@ -54,8 +55,8 @@ Roommate: "等下等下，你先别拆，我录着呢—"
 Mei: "什么东西啊，还挺沉。"
 Mei: "哎这猫……你画的？"
 
-0-5s: Mei clears the table, notices the box, picks it up without ceremony.
-5-11s: She opens it, pulls out the mug, turns it in her hands, laughs before she says anything.
-11-15s: She is still turning the mug, teasing her roommate about the crooked cat ear, sentence unfinished as the recording stops.
+0-4s: Mei clears the table, notices the box, picks it up without ceremony.
+4-9s: She opens it, pulls out the mug, turns it in her hands, laughs before she says anything.
+9-15s: She is still turning the mug, teasing her roommate about the crooked cat ear, then nudges the phone with her elbow, frame shakes, sentence unfinished as the recording stops.
 
 Settings: 9:16, 720p, 15 seconds, native audio on, four reference images attached.
