@@ -1,0 +1,5 @@
+name: "ai_ugc_realism"
+title: "AI UGC Realism Video"
+description: "Generate photorealistic phone-shot UGC-style AI videos with the six realism rules, character sheet, product references, and ten-block prompt structure."
+category: "Work and knowledge"
+include_in_prompt: false
