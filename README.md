@@ -34,6 +34,10 @@ Most AI UGC looks fake because the person, light, and background are all too per
 
 Photorealistic synthetic UGC can mislead viewers. If a clip promotes a product, disclose that it is AI-generated. Realism is a craft choice, not a license to fake testimonials.
 
+## Author
+
+Keane ([@esrhengwu](https://x.com/esrhengwu) on X, [@ESRHENG](https://github.com/ESRHENG) on GitHub)
+
 ## Credit
 
 Method distilled and rewritten from a public tutorial by Billel ([@billelxyz](https://x.com/billelxyz/status/2134231591895322866)), "AI Realism using Muse 2 (FULL GUIDE)". This repository is an original, agent-ready write-up of the technique, not a copy of the article, and is not affiliated with the author.
