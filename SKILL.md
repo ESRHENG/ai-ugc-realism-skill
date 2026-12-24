@@ -1,5 +1,6 @@
 ---
 name: ai-ugc-realism
+author: "@esrhengwu"
 description: Generate photorealistic, phone-shot UGC-style AI videos (unboxings, product reveals, everyday moments) that look captured by a person in the room instead of rendered. Use when the user wants realistic AI video, fake-UGC ads, product demo clips, or asks why their AI video looks too perfect, too clean, or like an ad.
 ---
 
